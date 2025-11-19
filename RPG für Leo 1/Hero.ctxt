@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=Hero
+comment0.text=\r\n\ Beschreiben\ Sie\ hier\ die\ Klasse\ Hero.\r\n\ \r\n\ @author\ (Ihr\ Name)\ \r\n\ @version\ (eine\ Versionsnummer\ oder\ ein\ Datum)\r\n
+comment1.params=name\ Race\ Class\ c
+comment1.target=Hero(java.lang.String,\ int,\ int,\ Controler)
+comment1.text=\r\n\ Konstruktor\ f\u00FCr\ Objekte\ der\ Klasse\ Hero\r\n
+comment10.params=
+comment10.target=int\ gethealth()
+comment2.params=i
+comment2.target=void\ enablespell(int)
+comment3.params=
+comment3.target=int\ getstrenth()
+comment4.params=
+comment4.target=int\ getcon()
+comment5.params=
+comment5.target=int\ getdex()
+comment6.params=
+comment6.target=int\ getwintelligence()
+comment7.params=
+comment7.target=int\ gewisdom()
+comment8.params=
+comment8.target=int\ getcharisma()
+comment9.params=x
+comment9.target=void\ heal(int)
+comment9.text=\r\n\ Ein\ Beispiel\ einer\ Methode\ -\ ersetzen\ Sie\ diesen\ Kommentar\ mit\ Ihrem\ eigenen\r\n\ \r\n\ @param\ \ y\ \ \ \ ein\ Beispielparameter\ f\u00FCr\ eine\ Methode\r\n\ @return\ \ \ \ \ \ \ \ die\ Summe\ aus\ x\ und\ y\r\n
+numComments=11

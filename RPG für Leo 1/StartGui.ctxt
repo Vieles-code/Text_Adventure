@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=StartGui
+comment0.text=\r\n\ Beschreiben\ Sie\ hier\ die\ Klasse\ Gui.\r\n\ \r\n\ @author\ (Ihr\ Name)\ \r\n\ @version\ (eine\ Versionsnummer\ oder\ ein\ Datum)\r\n
+comment1.params=c
+comment1.target=StartGui(Controler)
+comment1.text=\r\n\ Konstruktor\ f\u00FCr\ Objekte\ der\ Klasse\ Gui\r\n
+comment2.params=
+comment2.target=void\ guistage2()
+comment3.params=
+comment3.target=void\ guistage3()
+comment4.params=
+comment4.target=void\ guistage4()
+comment5.params=
+comment5.target=void\ guistage5()
+comment6.params=Inhalt
+comment6.target=void\ setText(java.lang.String)
+comment7.params=Inhalt
+comment7.target=void\ setTexteingabe(java.lang.String)
+comment8.params=e
+comment8.target=void\ actionPerformed(java.awt.event.ActionEvent)
+numComments=9

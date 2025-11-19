@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Charcreation
+comment0.text=\r\n\ Beschreiben\ Sie\ hier\ die\ Klasse\ Charcreation.\r\n\ \r\n\ @author\ (Ihr\ Name)\ \r\n\ @version\ (eine\ Versionsnummer\ oder\ ein\ Datum)\r\n
+comment1.params=
+comment1.target=Charcreation()
+comment1.text=\r\n\ Konstruktor\ f\u00FCr\ Objekte\ der\ Klasse\ Charcreation\r\n
+comment2.params=Class
+comment2.target=void\ setClass(int)
+comment3.params=Race
+comment3.target=void\ setRace(int)
+comment4.params=name
+comment4.target=void\ setname(java.lang.String)
+comment5.params=
+comment5.target=int\ getCharClass()
+comment6.params=
+comment6.target=int\ getCharRace()
+comment7.params=
+comment7.target=java.lang.String\ getname()
+comment8.params=
+comment8.target=java.lang.String\ getsCharRace()
+comment9.params=
+comment9.target=java.lang.String\ getsCharClass()
+numComments=10

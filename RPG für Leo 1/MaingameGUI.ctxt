@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=MaingameGUI
+comment0.text=\r\n\ Beschreiben\ Sie\ hier\ die\ Klasse\ MaingameGui.\r\n\ \r\n\ @author\ (Ihr\ Name)\ \r\n\ @version\ (eine\ Versionsnummer\ oder\ ein\ Datum)\r\n
+comment1.params=
+comment1.target=MaingameGUI()
+comment1.text=\r\n\ Konstruktor\ f\u00FCr\ Objekte\ der\ Klasse\ MaingameGui\r\n
+comment2.params=e
+comment2.target=void\ actionPerformed(java.awt.event.ActionEvent)
+numComments=3
