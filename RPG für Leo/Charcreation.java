@@ -65,11 +65,31 @@ public class Charcreation
       }
       if (getCharRace()==3)
       {
-       sRace="Mensch"; 
+       sRace="Zwerg"; 
       }
       if (getCharRace()==4 )
       {
-       sRace="Mensch"; 
+       sRace="Dino"; 
+      }
+      return sRace;
+    }
+    public String getsCharClass()
+    {
+      if (getCharClass()==1)
+      {
+       sRace="Magier"; 
+      }
+      if (getCharClass()==2)
+      {
+       sRace="Krieger"; 
+      }
+      if (getCharClass()==3)
+      {
+       sRace="Waldläufer"; 
+      }
+      if (getCharClass()==4 )
+      {
+       sRace="Dieb"; 
       }
       return sRace;
     }

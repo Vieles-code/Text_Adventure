@@ -6,6 +6,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
 import java.awt.GridLayout;
 import java.awt.Color;
+import java.awt.Panel;
 /**
  * Beschreiben Sie hier die Klasse Gui.
  * 
@@ -22,7 +23,13 @@ public class StartGui extends Frame implements ActionListener
     private TextField eingabe;
     private Button weiterB;
     private int guistage;
-     /**
+    private Panel buttonpanel;
+    private Button option1B;
+    private Button option2B;
+    private Button option3B;
+    private Button option4B;
+    private Button option[];
+    /**
      * Konstruktor für Objekte der Klasse Gui
      */
     public StartGui(Controler c)
@@ -32,19 +39,22 @@ public class StartGui extends Frame implements ActionListener
         super("RPG-Spiel");
         guistage= 1;
         cc= new Charcreation();
+        option= new Button[5];
         this.c=c;
+        setLayout(new BorderLayout());
         newCharB= new Button("Erzählen (Create a new Char)");
         Ausgabestart=new TextField();
         setText("Herzlich Willkommen zu diesem Abenteur. Bevor wir aufbrechen erzählt mir doch ein Wenig von euch");
         newCharB.addActionListener(this);
         add("Center",Ausgabestart);
         add("South",newCharB);
-        setSize(300,300);
+        setSize(500,500);
         setVisible(true);
     }
     public void guistage2()
     {
      remove(newCharB);
+    
      weiterB= new Button("Weiter");
      setText("Wie heißt ihr den wertes Wesen?(bitte ins andere Textfeld eintippen. Dann Weiter klicken.)");
      add("South",weiterB);
@@ -53,27 +63,76 @@ public class StartGui extends Frame implements ActionListener
      guistage=2;
      weiterB.addActionListener(this);
      
-     
+     validate();
      repaint();
      
      
     }
     public void guistage3()
     {
-     setText(cc.getname() +"heißt ihr also? Naja was haben sich eure Eltern nur dabei gedacht.Auf der anderen Seite garkein unpassender Name für ein...(Bitte Rasse eingeben. Elf oder Mensch oder Zwerg oder Dino. )");
+     if(cc.getname().equals("")){
+     cc.setname("Niemand");
+     setText("Ihr habt keinen Namen. Wer ist man den ohne Namen? Dann ist man Niemand. Ihr seid Niemand. Dennoch bleibt unverkennbar ihr seid ein...(Bitte Rasse eingeben. Elf oder Mensch oder Zwerg oder Dino. )");
+     
+    }
+     else
+     setText(cc.getname() +" heißt ihr also? Naja was haben sich eure Eltern nur dabei gedacht." + System.lineSeparator() +"Auf der anderen Seite garkein unpassender Name für ein...(Bitte Rasse eingeben. Elf oder Mensch oder Zwerg oder Dino. )");
+     
      setTexteingabe("");
      guistage=3;
-     
+     validate();
+     repaint();
      
     }
     public void guistage4()
     {
-     setText("Ein "+cc.getsCharRace()+". Eures Gleichen sieht man hier heute selten.");
+     remove(weiterB);
+     buttonpanel= new Panel();
+     buttonpanel.setLayout(new GridLayout());
+     add(buttonpanel,BorderLayout.SOUTH);
+     for(int i=1;i<=4;i++)
+     {
+      if (i==1)
+      {
+       option[i]= new Button("Magier");
+      }
+      if (i==2)
+      {
+       option[i]= new Button("Krieger");
+      }
+      if (i==3)
+      {
+       option[i]= new Button("Waldi");
+      }
+      if (i==4)
+      {
+       option[i]= new Button("Dieb");
+      }
+     }
+        for(int i=1;i<=4;i++)
+     {
+        buttonpanel.add(option[i]);        
+     
+    
+      }
+      for(int i=1;i<=4;i++)
+     {
+        option[i].addActionListener(this);   
+     
+    
+      }
+     System.out.println("test");
+     setText("Ein "+cc.getsCharRace()+". Eures Gleichen sieht man hier heute selten. Und dan auch noch in der Gewandung eines...");
      setTexteingabe("");
      guistage=4;
      validate();
      repaint();
      
+    }
+    public void guistage5()
+    {
+     setText(cc.getsCharClass());
+    
     }
     public void setText(String Inhalt)
     {
@@ -87,6 +146,17 @@ public class StartGui extends Frame implements ActionListener
     }
     public void actionPerformed(ActionEvent e)
     {
+        for(int i=1;i<=4;i++)
+        {
+            if(guistage==4)
+        {
+         if (e.getSource() == option[i])
+         {
+           cc.setClass(i);
+           guistage5();
+         }    
+        } 
+        }
          if (e.getSource() == newCharB)
         {
             
